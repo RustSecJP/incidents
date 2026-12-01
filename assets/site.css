@@ -10,13 +10,16 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 /* ヘッダー */
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
 .top-in{max-width:1120px;margin:0 auto;padding:0 24px;min-height:56px;display:flex;align-items:center;gap:28px}
-.brand{display:flex;align-items:baseline;gap:8px;color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap;letter-spacing:.01em}
+.brand{display:flex;align-items:baseline;gap:8px;margin:0;color:var(--ink);font-size:15px;white-space:nowrap;letter-spacing:.01em}
+.brand a{color:var(--ink);text-decoration:none}
+.brand a:hover{text-decoration:underline}
 .brand b{font-weight:700}
-.brand-mark{display:none}
+.brand-sep{color:var(--sub)}
 .nav{display:flex;gap:22px;flex:1;overflow-x:auto;scrollbar-width:none;align-self:stretch}
 .nav::-webkit-scrollbar{display:none}
 .nav a{display:flex;align-items:center;color:var(--sub);text-decoration:none;font-size:14px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
 .nav a:hover{color:var(--ink)}
+.nav a.nav-back{margin-left:auto;color:var(--ink)}
 .nav a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:var(--rule)}
 .gh,.lang{padding:6px 12px;border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:13px;white-space:nowrap;background:var(--bg)}
 .gh:hover,.lang:hover{background:var(--ink);color:var(--bg)}

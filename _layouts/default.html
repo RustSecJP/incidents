@@ -17,13 +17,13 @@
 <a class="skip" href="#main">本文へ移動</a>
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">RS</span><span>RustSecJP <b>incidents</b></span></a>
+    <p class="brand"><a class="brand-home" href="https://rustsecjp.github.io/" title="RustSecJP のトップページへ">RustSecJP</a><span class="brand-sep" aria-hidden="true">/</span><a href="{{ '/' | relative_url }}"><b>incidents</b></a></p>
     <nav class="nav" aria-label="メインメニュー">
       {% assign items = "ホーム|/,キャンペーン|/campaigns/,番号の仕様|/spec/campaign-id.html" | split: "," %}
       {% for it in items %}{% assign p = it | split: "|" %}
       <a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>
       {% endfor %}
-      <a href="https://rustsecjp.github.io/">RustSecJP</a>
+      <a class="nav-back" href="https://rustsecjp.github.io/">← RustSecJP のトップ</a>
     </nav>
     <a class="gh" href="{{ site.repo_url }}/issues">Issue を出す</a>
   </div>
